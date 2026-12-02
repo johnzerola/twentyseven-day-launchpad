@@ -4,6 +4,10 @@ Protótipo de plataforma web que ajuda criadores de canais do YouTube a seguir u
 
 > **Status:** projeto em desenvolvimento, com apoio de ferramentas de IA. Funcionalidades, textos de marketing e números exibidos na landing page ainda precisam de revisão. Veja as [issues abertas](../../issues).
 
+![Demonstração do AutoPilot e do orquestrador de agentes do Monetiza27](docs/demo.gif)
+
+*Prévia do AutoPilot, do orquestrador de 12 agentes e da tela de canais. O app ainda está em desenvolvimento; números e textos da interface podem mudar.*
+
 ## O que tem no código
 
 - **Interface** em React + TypeScript (rotas em `src/App.tsx`): landing, login, onboarding, dashboard, canais, busca de canais, explorador de nichos, roteiros, títulos, banco de vídeos virais, acompanhamento de 30 dias (`/tracker`), ferramentas de crescimento, tendências de Shorts, calendário e página de preços.
@@ -40,7 +44,7 @@ As Edge Functions precisam de segredos de servidor (chaves de IA, YouTube, Strip
 
 ## Capturas de tela
 
-_Em breve: capturas reais da landing, do dashboard e do tracker de 27 dias._
+Há uma demonstração animada no início deste README (`docs/demo.gif`). Capturas estáticas da landing, do dashboard e do tracker de 27 dias ainda podem ser acrescentadas.
 
 ## Contribuir
 
